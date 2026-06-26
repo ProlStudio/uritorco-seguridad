@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /privacy-policy.html
+Disallow: /terms-and-conditions.html
+Disallow: /refund-policy.html
+
+Sitemap: https://uritorcoseguridad.com.ar/sitemap.xml

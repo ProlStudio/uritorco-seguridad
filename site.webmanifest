@@ -1,0 +1,16 @@
+{
+  "name": "Uritorco Seguridad Privada",
+  "short_name": "Uritorco",
+  "description": "Gestión integral de seguridad privada en Córdoba, Argentina.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0B1929",
+  "theme_color": "#0B1929",
+  "icons": [
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
